@@ -13,3 +13,9 @@ Read in this order, then work only through the `job` skill.
 - Not decided yet? Put it under "Open questions" in the plan.
 - Compose screens from ratel-core only; never call the API directly.
 - Tests are never deleted. Run `flutter analyze` and `flutter test` before finishing a job.
+
+## Git
+- Never commit or push to `main` or `test`.
+- One branch per job, from `test`: `<feature>/<ref>-<slug>`.
+- Open a pull request into `test`. Only the owner merges, and only `test` goes into `main`.
+- Never force-push a shared branch or change `.github/`.
